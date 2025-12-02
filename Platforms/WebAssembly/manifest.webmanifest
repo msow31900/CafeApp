@@ -1,0 +1,10 @@
+{
+  "background_color": "#ffffff",
+  "description": "CafeApp",
+  "display": "standalone",
+  "name": "CafeApp",
+  "short_name": "CafeApp",
+  "start_url": "/index.html",
+  "theme_color": "#ffffff",
+  "scope": "/"
+}
